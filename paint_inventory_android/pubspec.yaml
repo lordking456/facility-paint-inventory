@@ -1,0 +1,22 @@
+name: facility_paint_inventory
+description: Offline-first Android paint inventory for Facility teams.
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.12.0
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  connectivity_plus: ^7.3.2
+  excel: ^4.0.6
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  flutter_secure_storage: ^11.2.0
+  collection: ^1.19.1
+flutter:
+  uses-material-design: true
